@@ -12,8 +12,7 @@ I am also exploring retrieval-augmented generation and LLM-based agents.
 
 ### Research Interests
 
-- Machine Learning
-- Information Retrieval & Ranking Evaluation
 - Computer Vision & Multimodal Learning
+- Information Retrieval & Ranking Evaluation
 - Reinforcement Learning & Sequential Decision-Making
 - Retrieval-Augmented Generation & LLM-based Agents
