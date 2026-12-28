@@ -2,10 +2,10 @@
 
 Hi! I'm a master's student in Artificial Intelligence at Penn State University.
 
-I am particularly interested in evaluation under incomplete information and sequential decision-making under uncertainty.
+My research focuses on information retrieval. I am particularly interested in evaluation under incomplete information and sequential decision-making under uncertainty.
 
 ### Research Interests
 
-- Information Retrieval & Agentic AI
-- Computer Vision & Multimodal Learning
-- Reinforcement Learning & Decision-Making
+- Retrieval, Ranking & Evaluation
+- Agentic Search & Retrieval-Augmented Generation
+- Multimodal Retrieval & Information Access
