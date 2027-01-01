@@ -7,5 +7,5 @@ My research focuses on information retrieval. I am particularly interested in ev
 ### Research Interests
 
 - Retrieval, Ranking & Evaluation
-- Agentic Search & Retrieval-Augmented Generation
-- Multimodal Retrieval & Information Access
+- Agentic Search
+- Retrieval-Augmented Reasoning
